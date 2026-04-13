@@ -1,0 +1,63 @@
+========================================
+  OPC 网站 - 一键启动服务器
+========================================
+
+🚀 使用方法
+-------------------
+双击运行：start-server.bat
+
+脚本会自动：
+1. 查找系统中的 Python
+2. 启动 HTTP 服务器
+3. 显示访问地址
+
+📍 访问地址
+-------------------
+http://localhost:8080/
+
+🛑 停止服务器
+-------------------
+在命令行窗口按 Ctrl+C
+
+🔧 支持的 Python 位置
+-------------------
+脚本会自动查找以下位置的 Python：
+
+✓ 系统 PATH 中的 python
+✓ 系统 PATH 中的 python3
+✓ C:\Python37\python.exe
+✓ C:\Python38\python.exe
+✓ C:\Python39\python.exe
+✓ %LOCALAPPDATA%\Programs\Python\Python38\python.exe
+✓ %LOCALAPPDATA%\Programs\Python\Python39\python.exe
+✓ %LOCALAPPDATA%\Programs\Python\Python310\python.exe
+✓ %LOCALAPPDATA%\Programs\Python\Python311\python.exe
+✓ py 启动器
+
+❓ 常见问题
+-------------------
+
+Q: 提示找不到 Python？
+A: 1. 确认已安装 Python
+   2. 如果 Python 在非标准路径，需要手动指定
+   3. 或者使用手动启动方式
+
+Q: 端口 8080 被占用？
+A: 修改脚本中的端口号：
+   python -m http.server 8081
+
+Q: 手动启动方式？
+A: 打开命令提示符：
+   cd dist
+   python -m http.server 8080
+
+📋 系统要求
+-------------------
+✓ Windows 7/10/11
+✓ Python 3.7+ 或 Node.js 14+
+✓ 现代浏览器（Chrome/Firefox/Edge）
+
+========================================
+  版本：v2.0
+  更新：2026-04-07
+========================================
